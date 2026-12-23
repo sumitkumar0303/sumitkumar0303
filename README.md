@@ -1,114 +1,99 @@
 
-<div align="left">
-
 # Hi, I'm Sumit Kumar 👋
 
-### React | Next.js | Node.js | SaaS & AI
+### Microsoft Power Automate | Copilot Studio | AI & Workflow Automation
 
-I create high quality, user friendly and business relevant websites that are also modern and scalable.
+My focus is on using AI and Microsoft automation technologies to simplify business processes, reduce repetitive tasks, and connect applications.
 
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/SaaS-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge)
+![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-742774?style=for-the-badge)
+![Desktop RPA](https://img.shields.io/badge/Desktop%20RPA-0078D4?style=for-the-badge)
+![AI Automation](https://img.shields.io/badge/AI%20Automation-512BD4?style=for-the-badge)
+![API Integration](https://img.shields.io/badge/API%20Integration-00897B?style=for-the-badge)
 
-</div>
+---
 
-<hr>
+## About Me
 
-## 👨‍💻 About Me
+I'm a technology professional with a background in full-stack development and a growing focus on AI and Microsoft automation.
 
-Within my areas of expertise I can create web applications for: front-end, SaaS, back-end APIs and also e-commerce and AI enhanced websites. Plus I can produce admin dashboards.
+Through hands-on training and practical demo projects, I am developing solutions that combine workflow automation, AI agents, robotic process automation, and API integrations.
 
-## 🚀 Projects
+My approach is to understand the business process first and then identify the right technology to simplify it.
 
-- Web application
-- SaaS & dashboard
-- React/Next.js
-- Node.js
-- REST APIs
-- AI enhanced website
-- E-commerce
-- Admin dashboard
-- Task & process
-- Business Website
+## AI & Microsoft Automation
 
-<hr>
+### Microsoft Power Automate
+- Cloud workflows
+- Business process automation
+- Approval workflows
+- Email and notification automation
+- Microsoft 365 integrations
+- SharePoint and Excel automation
 
-## 🛠️ Skills
+### Microsoft Copilot Studio
+- Custom AI agents
+- Conversational chatbots
+- Knowledge-based assistants
+- Workflow integration
+- Business support automation
 
-### Front-end:
-React, Next.js, Typescript, JavaScript, HTML5, CSS3
+### Power Automate Desktop & RPA
+- Repetitive desktop task automation
+- Data entry automation
+- Excel and file processing
+- Browser-based workflows
+- Desktop application automation
 
-### Back-end:
-Node.js, Express.js, REST APIs
+### AI & API Integration
+- AI-powered workflows
+- AI model and API integration
+- REST API integration
+- Third-party application connectivity
+- Data processing automation
 
-### General:
-Git, GitHub, API Integration. Plus responsive and Component Based design.
+---
 
-### AI:
-AI API Integration, Chatbot, Content Creation and Document Process.
+## Technical Background
 
-<hr>
+My full-stack development background supports my work in automation, application integration, and custom business solutions.
 
-## 💼 Projects
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 1. AI Work Space website
+- React and Next.js applications
+- Node.js and REST APIs
+- SaaS applications and dashboards
+- Custom application integrations
 
-An AI enhanced workspace offering features such as chatbots, content creation, document summarisation and intelligent processes.
+---
 
-### 2. Next.js SaaS Dashboard
+## What I'm Working On
 
-Modern SaaS website offering features such as user, subscription and data analysis plus responsive and process driven functionality.
+- Microsoft Power Automate workflow demos
+- Copilot Studio AI agent prototypes
+- Desktop RPA automation scenarios
+- AI and API integration examples
+- Practical business process automation solutions
 
-### 3. Full stack e-commerce website
+This GitHub profile brings together my technical background, hands-on learning, and practical development projects.
 
-Includes product navigation, basket, checkout facility and order control within a modern e-commerce setting.
+---
 
-### 4. Node.js REST API
+## Open to Freelance Opportunities
 
-Back-end API comprising of user authentication, user and validation controls and a REST architecture.
+I'm interested in helping businesses with:
 
-### 5. Responsive admin dashboard
+- Microsoft Power Automate workflows
+- AI agents and chatbots
+- Desktop automation and RPA
+- Business process automation
+- API and application integrations
 
-Admin dashboard providing analytical and tabular data together with user related functionality. Plus re-usable UI components.
+## Explore My Work
 
-### 6. Task website
+Browse my repositories for development projects, automation demonstrations, and technical experiments.
 
-Project control site with Kanban process functionality and task, prioritisation and team related features.
-
-<hr>
-
-## 💡 What I Can Do for You
-
-I can produce high quality web applications, either driven by business needs or productisation.
-
-Across these areas, whether front-end, SaaS, back-end API, AI and/or Full-Stack Development, I can generate high quality, and user focussed, web applications.
-
-<hr>
-
-## 🤝 Freelance Available
-
-I can offer freelance support with:
-
-- React
-- Next.js
-- Node.js
-- Full stack
-- SaaS
-- API & AI integration
-
-<hr>
-
-## 📌 Explore My Work
-
-Please view my pinned Repositories to see some examples of my work.
-
-<div align="left">
-
-### Let’s collaboratively create something beneficial.
-
-</div>
+Let's make everyday business processes simpler through technology.
